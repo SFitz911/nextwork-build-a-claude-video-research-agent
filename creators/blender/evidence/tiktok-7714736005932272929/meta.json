@@ -1,0 +1,35 @@
+{
+  "platform": "tiktok",
+  "id": "7714736005932272929",
+  "title": "Meet Bowie, a dachshund who can't sit still. Brought to life by Rik u...",
+  "uploader": "blender_org",
+  "url": "https://www.tiktok.com/@blender_org/video/7714736005932272929",
+  "source_duration_s": 31,
+  "license": null,
+  "license_note": "not reported by yt-dlp metadata for this video",
+  "upload_date": "2026-12-02",
+  "clip": {
+    "file": "clip.mp4",
+    "start_s": 0.0,
+    "duration_s": 29.917,
+    "height_px": 240
+  },
+  "captions": {
+    "status": "none-en",
+    "transcript_file": "transcript.txt",
+    "cues_in_clip": 0
+  },
+  "transcript": {
+    "source": "machine-stt-whisper-tiny.en",
+    "speech_detected": true,
+    "note": "machine speech-to-text (whisper tiny.en), not platform captions"
+  },
+  "files": [
+    "clip.mp4",
+    "shot.jpg",
+    "audio.m4a",
+    "meta.json",
+    "transcript.txt"
+  ],
+  "fetched_at": "2026-12-03T10:27:06+00:00"
+}

@@ -1,0 +1,8 @@
+{
+  "what_happens": "The first 29.9 s of a 31 s TikTok from @blender_org. The middle frame (shot.jpg) shows a cartoon dachshund character rendered against a blue background, with a 3D-software timeline bar along the bottom and a small caption-like overlay near the dog. The platform reported no English captions. transcript.txt is MACHINE SPEECH-TO-TEXT (whisper tiny.en, run locally, NOT platform captions), and it finds a spoken voice-over about a clay pencil add-on for drawing 3D shapes with grease pencil, for 2D animation without a rig. The same transcript is rough and may be wrong: it runs to about 27 s, several phrases read as garbled (for example 'you're not found to the rig'), it gives a web address as 'studio.planet.org' that could not be checked, and it ends in a run of non-words. Only the two quoted lines are kept, because they read cleanly. The title in meta.json, 'Meet Bowie, a dachshund who can't sit still. Brought to life by Rik u...', is truncated by yt-dlp and is the only text source for the subject.",
+  "quotes": [
+    "It allows you to draw 3D shapes with grease pencil.",
+    "I'm doing traditional 2D animation without a rig."
+  ],
+  "takeaway": "This clip supports that Blender's TikTok account posts short animation content featuring a named character, and that this post includes a spoken demo of a grease-pencil-based animation workflow (machine transcript, so treat the wording as approximate). It does not show the full workflow, and it does not confirm the web address, the add-on's name or where it is sold, because the machine transcript garbles those words and the title is truncated."
+}

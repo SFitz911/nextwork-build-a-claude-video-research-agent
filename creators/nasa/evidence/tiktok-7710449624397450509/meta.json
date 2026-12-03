@@ -1,0 +1,35 @@
+{
+  "platform": "tiktok",
+  "id": "7710449624397450509",
+  "title": "Your name could be going to Saturn’s moon Titan! 🪐 In 2028, NASA’s Dr...",
+  "uploader": "nasa",
+  "url": "https://www.tiktok.com/@nasa/video/7710449624397450509",
+  "source_duration_s": 50,
+  "license": null,
+  "license_note": "not reported by yt-dlp metadata for this video",
+  "upload_date": "2026-11-21",
+  "clip": {
+    "file": "clip.mp4",
+    "start_s": 0.0,
+    "duration_s": 29.93,
+    "height_px": 240
+  },
+  "captions": {
+    "status": "none-en",
+    "transcript_file": "transcript.txt",
+    "cues_in_clip": 0
+  },
+  "transcript": {
+    "source": "machine-stt-whisper-tiny.en",
+    "speech_detected": false,
+    "note": "machine speech-to-text (whisper tiny.en), not platform captions"
+  },
+  "files": [
+    "clip.mp4",
+    "shot.jpg",
+    "audio.m4a",
+    "meta.json",
+    "transcript.txt"
+  ],
+  "fetched_at": "2026-12-03T10:26:49+00:00"
+}

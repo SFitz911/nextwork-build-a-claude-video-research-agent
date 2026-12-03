@@ -1,0 +1,30 @@
+[
+  {
+    "platform": "youtube",
+    "id": "WeA7edXsU40",
+    "url": "https://www.youtube.com/watch?v=WeA7edXsU40",
+    "creator": "NASA",
+    "why": "Official NASA channel upload 'We Are NASA' (about 2:23, uploaded 2018-11-16). It has manually added English captions, so it can be checked against the platform's own transcript. It is under the 5-minute limit."
+  },
+  {
+    "platform": "instagram",
+    "id": "nasa",
+    "url": "https://www.instagram.com/nasa/",
+    "creator": "NASA",
+    "why": "Public NASA Instagram profile (@nasa), the official NASA account. I used the page URL because I could not confirm a specific public post URL without browsing logged-in pages. The probe checks whether it is reachable."
+  },
+  {
+    "platform": "tiktok",
+    "id": "7710449624397450509",
+    "url": "https://www.tiktok.com/@nasa/video/7710449624397450509",
+    "creator": "NASA",
+    "why": "Public video from the official @nasa TikTok account (uploader 'NASA', about 50 s): 'Your name could be going to Saturn's moon Titan!' It was listed on the public profile page, so it is a verified post URL."
+  },
+  {
+    "platform": "facebook",
+    "id": "NASA",
+    "url": "https://www.facebook.com/NASA",
+    "creator": "NASA",
+    "why": "Public NASA Facebook page, the official NASA page. I used the page URL because I could not confirm a specific public video URL. The probe checks whether it is reachable."
+  }
+]

@@ -1,0 +1,15 @@
+# Source: https://www.youtube.com/watch?v=WeA7edXsU40
+# Captions: English, en-manual (platform-provided captions)
+# Clip span: 00:00.00 to 00:29.91 of clip.mp4 (source 00:00.00 to 00:29.91)
+# Timestamps are relative to the start of clip.mp4.
+# Only cues lying fully inside the clip are listed; 1 cue(s) that straddle the clip boundary were left out.
+
+[00:02.46 - 00:05.24] (bright, shining musical note)
+[00:05.24 - 00:07.82] - [Controller] Ignition sequence start.
+[00:07.82 - 00:10.90] - [Controller 2] Roger. All engines are running.
+[00:10.90 - 00:13.38] - [Narrator] We have taken tremendous steps.
+[00:13.38 - 00:17.60] - We choose to go to the Moon, before this decade is out.
+[00:17.60 - 00:20.26] - [Narrator] We have achieved the earth-shaking,
+[00:20.26 - 00:22.91] the breathtaking, the groundbreaking.
+[00:22.91 - 00:25.03] - [Astronaut] One small step for man.
+[00:25.03 - 00:27.22] - [Narrator] And left a mark in the heavens.

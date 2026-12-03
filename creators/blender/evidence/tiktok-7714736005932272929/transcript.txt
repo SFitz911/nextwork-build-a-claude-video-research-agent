@@ -1,0 +1,20 @@
+# Source: https://www.tiktok.com/@blender_org/video/7714736005932272929
+# Text source: MACHINE SPEECH-TO-TEXT, whisper tiny.en (faster-whisper, local CPU). NOT platform captions.
+# The words were generated from the clip's audio.m4a by a local model. They may
+# contain errors and were not checked against the platform's own captions.
+# Platform captions: none. yt-dlp found no English subtitle or caption track.
+# Clip span: 00:00.00 to 00:29.92 of clip.mp4
+# Timestamps are relative to the start of clip.mp4.
+
+[00:00.00 - 00:02.50] I'm testing the clay pencil add-on.
+[00:02.50 - 00:06.70] It allows you to draw 3D shapes with grease pencil.
+[00:06.70 - 00:09.80] I'm doing traditional 2D animation without a rig.
+[00:09.80 - 00:13.50] But with all the shapes, you're not found to the rig
+[00:13.50 - 00:14.70] that has been pre-made.
+[00:14.70 - 00:17.50] I try to be as expressive, come up with crazy
+[00:17.50 - 00:19.80] deformations that pop the animation.
+[00:19.80 - 00:21.10] People can find this file.
+[00:21.10 - 00:23.90] The other thing that we can do is use the tool,
+[00:23.90 - 00:26.50] the workflow on studio.planet.org.
+[00:26.50 - 00:27.70] Can download it there.
+[00:27.70 - 00:28.30] n...— … ... … … … … ...and... … … … ... ... ... ...

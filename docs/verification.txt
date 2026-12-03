@@ -1,0 +1,5 @@
+$ python3 verify.py | grep -q 'VIDEO AGENT OK' && echo VIDEO OK
+
+VIDEO OK
+
+[exit code 0]

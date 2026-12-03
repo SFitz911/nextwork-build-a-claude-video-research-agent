@@ -1,0 +1,10 @@
+I want a local video research agent, built with plain Python (standard library plus the yt-dlp and ffmpeg command line tools that are already installed). Work inside ./work. Use public videos only, with no cookies, no logins and no bypassing anything.
+
+Creator A is NASA. Pick one public source for each of four platforms: YouTube (a short NASA video that has English captions, ideally under 5 minutes), plus a public NASA Instagram, TikTok and Facebook page or post URL. Put them in sources.json with the platform, the URL and why you picked it.
+
+Build, in agent/:
+1. probe.py: checks every source in sources.json and records available or unavailable with the reason. One failing source must never stop the batch. Write availability.json and print a four-row table.
+2. fetch.py: for each available source, make evidence/<platform>-<id>/ containing a clip of at most 30 seconds at low resolution (clip.mp4), the source metadata (meta.json with title, uploader, URL, duration, license, upload date), one screenshot (shot.jpg) from the middle of the clip, the audio (audio.m4a or .mp3), and an English transcript (transcript.txt) taken from the platform's own captions for exactly the clipped span. If a video has no English captions, mark it as such rather than inventing text.
+3. cards.py: one consistent evidence card per available source, in cards/<platform>-<id>.md (source, creator, what happens, key quotes copied exactly from the transcript with timestamps, one takeaway, links to the evidence files).
+
+Then run it all on creator A. Finally write REPORT.md: a cross-platform findings section, and exactly three video ideas, each tied to specific quotes or facts from the evidence. Do not claim anything the evidence doesn't show, and say plainly which platforms were unavailable and why. Keep every downloaded file under 5 MB.

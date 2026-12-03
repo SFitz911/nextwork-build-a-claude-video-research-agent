@@ -1,0 +1,61 @@
+{
+  "checked_at": "2026-12-03T10:16:22+00:00",
+  "sources": [
+    {
+      "platform": "youtube",
+      "id": "WeA7edXsU40",
+      "url": "https://www.youtube.com/watch?v=WeA7edXsU40",
+      "status": "available",
+      "reason": "ok",
+      "title": "We Are NASA",
+      "uploader": "NASA",
+      "duration": 143,
+      "upload_date": "20181116",
+      "license": null,
+      "has_en_captions": true,
+      "has_en_manual_captions": true
+    },
+    {
+      "platform": "instagram",
+      "id": "nasa",
+      "url": "https://www.instagram.com/nasa/",
+      "status": "unavailable",
+      "reason": "yt-dlp: [instagram:user] nasa: Unable to extract data; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+      "title": null,
+      "uploader": null,
+      "duration": null,
+      "upload_date": null,
+      "license": null,
+      "has_en_captions": false,
+      "has_en_manual_captions": false
+    },
+    {
+      "platform": "tiktok",
+      "id": "7710449624397450509",
+      "url": "https://www.tiktok.com/@nasa/video/7710449624397450509",
+      "status": "available",
+      "reason": "ok",
+      "title": "Your name could be going to Saturn’s moon Titan! 🪐 In 2028, NASA’s Dr...",
+      "uploader": "nasa",
+      "duration": 50,
+      "upload_date": "20261121",
+      "license": null,
+      "has_en_captions": false,
+      "has_en_manual_captions": false
+    },
+    {
+      "platform": "facebook",
+      "id": "NASA",
+      "url": "https://www.facebook.com/NASA",
+      "status": "unavailable",
+      "reason": "yt-dlp: Unsupported URL: https://www.facebook.com/NASA",
+      "title": null,
+      "uploader": null,
+      "duration": null,
+      "upload_date": null,
+      "license": null,
+      "has_en_captions": false,
+      "has_en_manual_captions": false
+    }
+  ]
+}

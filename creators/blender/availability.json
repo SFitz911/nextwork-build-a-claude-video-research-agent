@@ -1,0 +1,61 @@
+{
+  "checked_at": "2026-12-03T10:21:06+00:00",
+  "sources": [
+    {
+      "platform": "youtube",
+      "id": "sO_lhW8av3U",
+      "url": "https://www.youtube.com/watch?v=sO_lhW8av3U",
+      "status": "available",
+      "reason": "ok",
+      "title": "Blender Conference 2026 Recap",
+      "uploader": "Blender",
+      "duration": 149,
+      "upload_date": "20261013",
+      "license": "Creative Commons Attribution license (reuse allowed)",
+      "has_en_captions": true,
+      "has_en_manual_captions": false
+    },
+    {
+      "platform": "instagram",
+      "id": "blender.official",
+      "url": "https://instagram.com/blender.official",
+      "status": "unavailable",
+      "reason": "yt-dlp: [instagram:user] blender.official: Unable to extract data; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+      "title": null,
+      "uploader": null,
+      "duration": null,
+      "upload_date": null,
+      "license": null,
+      "has_en_captions": false,
+      "has_en_manual_captions": false
+    },
+    {
+      "platform": "tiktok",
+      "id": "7714736005932272929",
+      "url": "https://www.tiktok.com/@blender_org/video/7714736005932272929",
+      "status": "available",
+      "reason": "ok",
+      "title": "Meet Bowie, a dachshund who can't sit still. Brought to life by Rik u...",
+      "uploader": "blender_org",
+      "duration": 31,
+      "upload_date": "20261202",
+      "license": null,
+      "has_en_captions": false,
+      "has_en_manual_captions": false
+    },
+    {
+      "platform": "facebook",
+      "id": "YourOwn3DSoftware",
+      "url": "https://facebook.com/YourOwn3DSoftware",
+      "status": "unavailable",
+      "reason": "yt-dlp: Unsupported URL: https://www.facebook.com/YourOwn3DSoftware",
+      "title": null,
+      "uploader": null,
+      "duration": null,
+      "upload_date": null,
+      "license": null,
+      "has_en_captions": false,
+      "has_en_manual_captions": false
+    }
+  ]
+}

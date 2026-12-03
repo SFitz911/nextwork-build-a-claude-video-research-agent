@@ -1,0 +1,7 @@
+{
+  "what_happens": "The first 29.9 s of the 2026 Blender Conference recap. The frame at the midpoint (shot.jpg) shows a seated, attentive audience in a lit conference hall with lanyards, facing a stage. The platform's English captions (auto-generated) have no words inside this span: the transcript header says they hold only a sound tag, [music]. transcript.txt therefore uses the machine speech-to-text fallback (whisper tiny.en, run locally, NOT platform captions). That model finds one line of speech, at 00:25.40 to 00:29.90, near the end of the clip. The words are machine-generated and may contain errors, and this single line is the only speech it found.",
+  "quotes": [
+    "Blender is just such a great tool and environment to share your passions."
+  ],
+  "takeaway": "This clip supports that Blender's official channel posts conference recap footage with auto-generated English captions, that the opening is music over a hall of attendees, and that a machine transcript hears one line near the end calling Blender a great tool for sharing passions. That line is machine speech, not a caption, and one line from a small model is weak evidence of what the speakers said. It does not show what was presented at the conference, and it says nothing about Blender's messaging beyond the recap's framing in the metadata description."
+}

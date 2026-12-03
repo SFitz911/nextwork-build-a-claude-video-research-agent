@@ -1,0 +1,9 @@
+# Source: https://www.tiktok.com/@nasa/video/7710449624397450509
+# Text source: MACHINE SPEECH-TO-TEXT, whisper tiny.en (faster-whisper, local CPU). NOT platform captions.
+# The words were generated from the clip's audio.m4a by a local model. They may
+# contain errors and were not checked against the platform's own captions.
+# Platform captions: none. yt-dlp found no English subtitle or caption track.
+# Clip span: 00:00.00 to 00:29.93 of clip.mp4
+# Timestamps are relative to the start of clip.mp4.
+
+no speech detected

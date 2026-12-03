@@ -1,0 +1,35 @@
+{
+  "platform": "youtube",
+  "id": "sO_lhW8av3U",
+  "title": "Blender Conference 2026 Recap",
+  "uploader": "Blender",
+  "url": "https://www.youtube.com/watch?v=sO_lhW8av3U",
+  "source_duration_s": 149,
+  "license": "Creative Commons Attribution license (reuse allowed)",
+  "license_note": null,
+  "upload_date": "2026-10-13",
+  "clip": {
+    "file": "clip.mp4",
+    "start_s": 0.0,
+    "duration_s": 29.92,
+    "height_px": 240
+  },
+  "captions": {
+    "status": "en-auto-generated",
+    "transcript_file": "transcript.txt",
+    "cues_in_clip": 1
+  },
+  "transcript": {
+    "source": "machine-stt-whisper-tiny.en",
+    "speech_detected": true,
+    "note": "machine speech-to-text (whisper tiny.en), not platform captions"
+  },
+  "files": [
+    "clip.mp4",
+    "shot.jpg",
+    "audio.m4a",
+    "meta.json",
+    "transcript.txt"
+  ],
+  "fetched_at": "2026-12-03T10:26:57+00:00"
+}

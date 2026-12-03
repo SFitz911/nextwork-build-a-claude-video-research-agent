@@ -1,0 +1,35 @@
+{
+  "platform": "youtube",
+  "id": "WeA7edXsU40",
+  "title": "We Are NASA",
+  "uploader": "NASA",
+  "url": "https://www.youtube.com/watch?v=WeA7edXsU40",
+  "source_duration_s": 143,
+  "license": null,
+  "license_note": "not reported by yt-dlp metadata for this video",
+  "upload_date": "2018-11-16",
+  "clip": {
+    "file": "clip.mp4",
+    "start_s": 0.0,
+    "duration_s": 29.907,
+    "height_px": 240
+  },
+  "captions": {
+    "status": "en-manual",
+    "transcript_file": "transcript.txt",
+    "cues_in_clip": 9
+  },
+  "transcript": {
+    "source": "platform-captions",
+    "speech_detected": true,
+    "note": "platform English captions"
+  },
+  "files": [
+    "clip.mp4",
+    "shot.jpg",
+    "audio.m4a",
+    "meta.json",
+    "transcript.txt"
+  ],
+  "fetched_at": "2026-12-03T10:26:42+00:00"
+}
